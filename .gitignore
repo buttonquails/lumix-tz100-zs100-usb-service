@@ -1,0 +1,12 @@
+*.bin
+*.zip
+*.exe
+zs100_reads/
+dec/
+out/
+zs100_probe_log.txt
+*key*.txt
+tools/keyscan
+tools/aes5dec
+*.o
+__pycache__/
