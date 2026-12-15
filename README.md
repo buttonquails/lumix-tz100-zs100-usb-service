@@ -2,6 +2,8 @@
 
 Dec 14, 2026 · [buttonquails](https://github.com/buttonquails)
 
+**Disclaimer:** For research on your own hardware. Not affiliated with or endorsed by Panasonic. Use at your own risk.
+
 I pulled the AES firmware key for the Lumix ZS100 / TZ100 (Ver. 1.2) out of the camera's RAM over USB, using read commands only. It decrypts the whole update file, and every part matches Panasonic's own checksums. The key isn't published.
 
 | Item | Value |
