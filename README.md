@@ -20,11 +20,12 @@ In factory test mode the camera exposes a service USB device (04DA:2370) that ca
 
 You need Windows, Python 3.12, Zadig and a micro-USB data cable. Run everything from `tools/`.
 
-1. Enter test mode: dial on P, hold DISP + AF/AE LOCK + Right and power on, press Playback, then hold AF/AE LOCK + Up and power off. A yellow triangle appears at startup.
-2. In Zadig, install WinUSB for 04DA:2370, then run `py -m pip install pyusb libusb-package`.
-3. `py -3.12 zs100_probe.py dump 0x80000000 8192 ram_80000000.bin --send` (tap the screen every 2 minutes so it doesn't sleep).
-4. On Linux, macOS or WSL: `gcc -O3 -o keyscan keyscan.c`, then `python3 zs100_keys.py scan ZS100V12.bin ram_80000000.bin 0x80000000`.
-5. `python3 zs100_keys.py decrypt ZS100V12.bin <key> out/` should report 22/22 verified.
+1. Download firmware Ver. 1.2 from [Panasonic](https://av.jpn.support.panasonic.com/support/global/cs/dsc/download/TZ100_TZ101_TZ110_ZS100_ZS110/index.html) and put `ZS100V12.bin` in `tools/`.
+2. Enter test mode: dial on P, hold DISP + AF/AE LOCK + Right and power on, press Playback, then hold AF/AE LOCK + Up and power off. A yellow triangle appears at startup.
+3. In Zadig, install WinUSB for 04DA:2370, then run `py -m pip install pyusb libusb-package`.
+4. `py -3.12 zs100_probe.py dump 0x80000000 8192 ram_80000000.bin --send` (tap the screen every 2 minutes so it doesn't sleep).
+5. On Linux, macOS or WSL: `gcc -O3 -o keyscan keyscan.c`, then `python3 zs100_keys.py scan ZS100V12.bin ram_80000000.bin 0x80000000`.
+6. `python3 zs100_keys.py decrypt ZS100V12.bin <key> out/` should report 22/22 verified.
 
 To leave test mode: dial on P, hold MENU/SET + Right and power off, then press DISP, Right, Right. This resets your settings.
 
