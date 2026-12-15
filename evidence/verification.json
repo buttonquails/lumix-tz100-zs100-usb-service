@@ -1,0 +1,211 @@
+{
+  "firmware": {
+    "name": "ZS100V12.bin (also TZ100V12.bin etc.)",
+    "version": "1.2",
+    "bytes": 74353664,
+    "sha256": "17a5b903ecd7d67f8e85bdeb85ab7f1a216ce6650bd09e70524b48413e5cac90"
+  },
+  "key_sha256": "499758f7a708f7986ac3bd180ac5d9a9363f0216df99ed0886ce94f7b203f362",
+  "key_ram_address": "0x807A619C",
+  "loader3_ram_address": "0x80000000",
+  "components": [
+    {
+      "index": 0,
+      "name": "loader1",
+      "bytes": 4096,
+      "encrypted": true,
+      "plaintext_sha256": "45ee46bf11aa8abb015522676f6173fc50494fcb72957df716b8cc7c6db6696a",
+      "iv": "d921fb6d50dd9223a3453a98a7e64b0b",
+      "verified_after_decryption": true
+    },
+    {
+      "index": 1,
+      "name": "loader2",
+      "bytes": 32768,
+      "encrypted": true,
+      "plaintext_sha256": "5e082a869cb6b9fb1e93cacc2eeadd7d65b24b156382ec6da0878de51326c562",
+      "iv": "45c44093db4cfb78afd6d968e141b9e3",
+      "verified_after_decryption": true
+    },
+    {
+      "index": 2,
+      "name": "loader3",
+      "bytes": 40960,
+      "encrypted": true,
+      "plaintext_sha256": "019febcdf4f985710e0ae1dee3d947dee054e0a221e12a7341b642c68fc48d5f",
+      "iv": "372963d0f186d0238ca92b760a92b52b",
+      "verified_after_decryption": true
+    },
+    {
+      "index": 3,
+      "name": "program",
+      "bytes": 8388608,
+      "encrypted": true,
+      "plaintext_sha256": "bd42cfa8e969a8289a2d180f624f5fcaf7829947cd76010e426599dbd4379f0a",
+      "iv": "69dd2486e89a63d0b09ce48fa04894e3",
+      "verified_after_decryption": true
+    },
+    {
+      "index": 4,
+      "name": "storage",
+      "bytes": 0,
+      "encrypted": false,
+      "plaintext_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "iv": null,
+      "verified_after_decryption": true
+    },
+    {
+      "index": 5,
+      "name": "postboot1",
+      "bytes": 4194304,
+      "encrypted": true,
+      "plaintext_sha256": "75918ff7d59c87a01e135fb983a48431015dcfface13c91c482bb6846af478b7",
+      "iv": "fc249f69143f434b237827a27ea9769c",
+      "verified_after_decryption": true
+    },
+    {
+      "index": 6,
+      "name": "postboot2",
+      "bytes": 6291456,
+      "encrypted": true,
+      "plaintext_sha256": "e82a450396710fe1c2746e9acc28755dd4960ea3b3648091c3098e7285382af9",
+      "iv": "2c8f081e38926dc9aa39c013b1246a49",
+      "verified_after_decryption": true
+    },
+    {
+      "index": 7,
+      "name": "postboot3",
+      "bytes": 131072,
+      "encrypted": true,
+      "plaintext_sha256": "6e9d04bd155731679a083776fb77ca7ddd1dac66af97fd3cf865e17605cec4d5",
+      "iv": "9a5a1ffc3898f0971463f8c0711c52e1",
+      "verified_after_decryption": true
+    },
+    {
+      "index": 8,
+      "name": "postboot4",
+      "bytes": 131072,
+      "encrypted": true,
+      "plaintext_sha256": "bc74c9c16cee7ebaddc4af7d4e9fb75a13a294b20ea546bc17e55a663f9e9565",
+      "iv": "7f33b9b4440d0cb79dec5f2c8f1d52d6",
+      "verified_after_decryption": true
+    },
+    {
+      "index": 9,
+      "name": "postboot5",
+      "bytes": 1703936,
+      "encrypted": true,
+      "plaintext_sha256": "7977cdef19d65f88f0a10899522bef5bf5986e000b0a7cb4da3ee5308edf01d5",
+      "iv": "34f0042372b949b6ca4b7feef36b7226",
+      "verified_after_decryption": true
+    },
+    {
+      "index": 10,
+      "name": "eep_ow_a",
+      "bytes": 18432,
+      "encrypted": true,
+      "plaintext_sha256": "541cc548864712f8cf9436384c4b8cbc18f108ee68760e59ae659e7e44647360",
+      "iv": "03f8cc4547351656c2687a9d60d9fcb7",
+      "verified_after_decryption": true
+    },
+    {
+      "index": 11,
+      "name": "eep_ow_b",
+      "bytes": 18432,
+      "encrypted": true,
+      "plaintext_sha256": "541cc548864712f8cf9436384c4b8cbc18f108ee68760e59ae659e7e44647360",
+      "iv": "b77bd54d8ba2484249b1e3a8b2150566",
+      "verified_after_decryption": true
+    },
+    {
+      "index": 12,
+      "name": "eep_adjfix",
+      "bytes": 49152,
+      "encrypted": true,
+      "plaintext_sha256": "2e87683c74fe9d13a332edb8001d09ea382223805ac47411c90ab9f42356107b",
+      "iv": "faa06036ba1f38af2aa84de80cf015b5",
+      "verified_after_decryption": true
+    },
+    {
+      "index": 13,
+      "name": "music",
+      "bytes": 3538944,
+      "encrypted": true,
+      "plaintext_sha256": "5dcc34ae10f9d7be2150752d7fbf4e7bae58d585ea3b3eeff93e985cf557c723",
+      "iv": "915fbb751fc4f96e36a508ef1bef232c",
+      "verified_after_decryption": true
+    },
+    {
+      "index": 14,
+      "name": "osdover",
+      "bytes": 7340032,
+      "encrypted": true,
+      "plaintext_sha256": "d030e0c9e18e0d9a1a4cc32a2b09f572bf152c41955a3d75f0cdea5ab1932ecd",
+      "iv": "71e23a71b8385a01d94f0972cc3a29d0",
+      "verified_after_decryption": true
+    },
+    {
+      "index": 15,
+      "name": "osddata",
+      "bytes": 8388608,
+      "encrypted": true,
+      "plaintext_sha256": "382683c4e0c3afec4a831cf2ed852ac7b967220c57c2e9bba4ac9202e08c6c6d",
+      "iv": "17bd5ac56278cee9be87bfd6de9205e4",
+      "verified_after_decryption": true
+    },
+    {
+      "index": 16,
+      "name": "koutei_kao",
+      "bytes": 114688,
+      "encrypted": true,
+      "plaintext_sha256": "0fb19aef2e26fbb568abce93c300cb41b2754c6e309726c880fd11c2a1f7776d",
+      "iv": "a594ca332eb260a251c146b6aa2bb120",
+      "verified_after_decryption": true
+    },
+    {
+      "index": 17,
+      "name": "avchd_info",
+      "bytes": 16384,
+      "encrypted": false,
+      "plaintext_sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+      "iv": null,
+      "verified_after_decryption": true
+    },
+    {
+      "index": 18,
+      "name": "eep_net_a",
+      "bytes": 131072,
+      "encrypted": false,
+      "plaintext_sha256": "b5a41c3758763bbec72769fab4a2533bf2db0b6312d93d25a695f9e4b9e02260",
+      "iv": null,
+      "verified_after_decryption": true
+    },
+    {
+      "index": 19,
+      "name": "eep_net_b",
+      "bytes": 131072,
+      "encrypted": false,
+      "plaintext_sha256": "b5a41c3758763bbec72769fab4a2533bf2db0b6312d93d25a695f9e4b9e02260",
+      "iv": null,
+      "verified_after_decryption": true
+    },
+    {
+      "index": 20,
+      "name": "usbcharge",
+      "bytes": 131072,
+      "encrypted": true,
+      "plaintext_sha256": "a81b7f627a24e97497abec69f6a57906a346b24fea57e2b048a2ed3592add97a",
+      "iv": "a23b13b587c8f856db13725988f644fe",
+      "verified_after_decryption": true
+    },
+    {
+      "index": 21,
+      "name": "focus_selec",
+      "bytes": 33554432,
+      "encrypted": true,
+      "plaintext_sha256": "063eb3d3d2417312fcde2031853dda6abe45c9a459c2973580fb87f4760738c4",
+      "iv": "bede277076dbd2dfe3d6f4d663ce9c81",
+      "verified_after_decryption": true
+    }
+  ]
+}
